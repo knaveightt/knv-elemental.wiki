@@ -1,4 +1,4 @@
-* [Home](https://github.com/knaveightt/knv-elemental/wiki)
+* [Home](https://github.com/knaveightt/knv-elemental/wiki/Elemental-Pearls-Wiki)
 * **User Guide**
   * [Datapack Installation](https://github.com/knaveightt/knv-elemental/wiki/Datapack-Installation)
   * [Getting Started](https://github.com/knaveightt/knv-elemental/wiki/Getting-Started)
