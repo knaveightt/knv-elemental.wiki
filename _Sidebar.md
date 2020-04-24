@@ -9,3 +9,9 @@
   * [Ice Pearls](https://github.com/knaveightt/knv-elemental/wiki/Ice-Pearls)
   * [Stone Pearls](https://github.com/knaveightt/knv-elemental/wiki/Stone-Pearls)
   * [Ender Pearls](https://github.com/knaveightt/knv-elemental/wiki/Ender-Pearls)
+* **Miscellaneous**
+  * Energy Frame
+  * Pearl Combinator
+  * Elemental Totem
+  * Elementalist Villager
+  * Crafting Materials
