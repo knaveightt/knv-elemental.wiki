@@ -10,8 +10,8 @@
   * [Stone Pearls](https://github.com/knaveightt/knv-elemental/wiki/Stone-Pearls)
   * [Ender Pearls](https://github.com/knaveightt/knv-elemental/wiki/Ender-Pearls)
 * **Miscellaneous**
-  * Energy Frame
-  * Pearl Combinator
-  * Elemental Totem
-  * Elementalist Villager
-  * Crafting Materials
+  * [Energy Frame](https://github.com/knaveightt/knv-elemental/wiki/Energy-Frame)
+  * [Pearl Combinator](https://github.com/knaveightt/knv-elemental/wiki/Pearl-Combinator)
+  * [Elemental Totem](https://github.com/knaveightt/knv-elemental/wiki/Elemental-Totem)
+  * [Elementalist Villager](https://github.com/knaveightt/knv-elemental/wiki/Elementalist-Villager)
+  * [Crafting Materials](https://github.com/knaveightt/knv-elemental/wiki/Crafting-Materials)
