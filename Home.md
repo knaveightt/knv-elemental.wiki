@@ -1,5 +1,4 @@
-# Knave's Elemental Pearls
-**Minecraft Version 1.15.2**
+### Knave's Elemental Pearls
 
 This in-progress Minecraft data pack adds *14 new types* of pearls alongside the current ender pearl. There are pearls across 5 elemental types: Fire, Air, Ice, Stone, and Ender. There are three flavors of pearls: the basic pearl, a "Greater" flavor which offers greater utility and power, and a devastating  "Ultimate" variant with spectacular (vanilla-friendly) effects. 
 
@@ -25,3 +24,5 @@ This in-progress Minecraft data pack adds *14 new types* of pearls alongside the
 [uep]: https://github.com/knaveightt/knv-elemental/blob/master/knv-elemental_Textures/assets/minecraft/textures/item/ender_pearl_ultimate.png?raw=true "Ultimate Ender Pearl"
 
 Review the various information regarding how to get setup and start using the new items by selecting the relevant pages in the sidebar. Have fun!
+
+**Note: This data pack has been created for Minecraft Version 1.15.2**
