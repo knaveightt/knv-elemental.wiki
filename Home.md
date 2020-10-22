@@ -25,4 +25,4 @@ This in-progress Minecraft data pack adds *14 new types* of pearls alongside the
 
 Review the various information regarding how to get setup and start using the new items by selecting the relevant pages in the sidebar. Have fun!
 
-**Note: This data pack has been created for Minecraft Version 1.16.1**
+**Note: This data pack has been created for Minecraft Version 1.16.3**
